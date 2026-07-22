@@ -4,6 +4,17 @@ Mobile app for searching bus routes, selecting stops, creating tickets and compl
 
 The app was built for a real transport ticketing project and required mobile app logic, Firebase backend, payment flow, deep links and production support.
 
+
+## Visual preview
+
+<p align="center">
+  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/4c1b8e222618009.67e9c8f5ac6e9.jpg" alt="Olimp Tickets app screen 1" width="31%">
+  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/15a645222618009.67e9c8f5acd68.jpg" alt="Olimp Tickets app screen 2" width="31%">
+  <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200_webp/cc7e71222618009.67e9c8f5adad1.jpg" alt="Olimp Tickets app screen 3" width="31%">
+</p>
+
+[View the complete visual case study on Behance](https://www.behance.net/gallery/222618009/Olimp-Tickets)
+
 ---
 
 ## My role
